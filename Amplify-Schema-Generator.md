@@ -17,3 +17,23 @@ amplify push
 
 - Annotated graphql schema file is stored in `amplify/backend/api/[api-name]/schema.graphql`.
 - Can be modified later.
+
+## Compile annotated graphql schema
+
+```
+$ amplify api gql-compile
+
+GraphQL schema compiled successfully.
+
+$ amplify status
+
+Current Environment: dev
+
+| Category | Resource name     | Operation | Provider plugin   |
+| -------- | ----------------- | --------- | ----------------- |
+| Api      | todoerMnishiguchi | Update    | awscloudformation |
+| Hosting  | S3AndCloudFront   | No Change | awscloudformation |
+| Auth     | todoerMnishiguchi | No Change | awscloudformation |
+
+$ amplify push
+```
