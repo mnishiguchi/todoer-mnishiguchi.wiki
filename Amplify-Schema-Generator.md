@@ -1,3 +1,5 @@
+## Create a new API from annotated graphql schema
+
 ```
 amplify api add
 ? Do you have an annotated GraphQL schema? Yes
