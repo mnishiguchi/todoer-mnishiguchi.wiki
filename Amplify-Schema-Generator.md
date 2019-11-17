@@ -39,3 +39,7 @@ Current Environment: dev
 
 $ amplify push
 ```
+
+## Graphql Schema Examples
+
+- https://github.com/ACloudGuru-Resources/Course_Introduction_to_AWS_AppSync/tree/master/schemas
