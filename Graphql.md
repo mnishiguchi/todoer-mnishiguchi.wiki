@@ -69,3 +69,7 @@ type MyType @HERE {
 - automatically streams records to ElasticSearch
 - search by match, matchPhrase, multiMatch etc
 - DynamoDB still maintains records but ElasticSearch is used for searches
+
+## Examples
+
+- https://github.com/ACloudGuru-Resources/Course_Introduction_to_AWS_AppSync/tree/master/schemas
