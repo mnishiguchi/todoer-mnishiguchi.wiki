@@ -73,3 +73,35 @@ type MyType @HERE {
 ## Examples
 
 - https://github.com/ACloudGuru-Resources/Course_Introduction_to_AWS_AppSync/tree/master/schemas
+
+```
+type Todo @model @versioned @auth(rules: [{allow: owner}]) {
+  id: ID!
+  name: String!
+  status: String!
+}
+```
+
+```
+type Question @model @versioned {
+  id: ID!
+  text: String!
+  tags: [String]
+  links: [String]
+  explanation: String
+  answers: [Answer] @connection(name: "QuestionChoices")
+}
+
+type Answer @model @versioned {
+  id: ID!
+  text: String
+  correct: Boolean
+  question: Question @connection(name: "QuestionChoices")
+}
+
+type Quiz @model(queries: {list: "listQuizzes", get: "getQuiz"}) @versioned {
+  id: ID!
+  title: String!
+  questions: [Question] @connection
+}
+```
