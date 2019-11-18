@@ -7,10 +7,6 @@ amplify push
 cat src/aws-exports.js
 ```
 
-Create a user in AWS console
-
-https://console.aws.amazon.com/cognito/users
-
 ```sh
 # Switch from API key to Amazon Cognito User Pool (if applicable)
 amplify api update
@@ -22,3 +18,10 @@ amplify api gql-compile
 # Generate code for queries, mutations and subscriptions
 amplify codegen add
 ```
+
+## Create a user in AWS console
+
+https://console.aws.amazon.com/cognito/users
+
+- a user that logs into the app
+- a user for our AWS console use
